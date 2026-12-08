@@ -235,8 +235,9 @@ function clientLabel({ client }: Project): string {
     padding-bottom: var(--space-2);
   }
 
+  /* On paper a write-up runs to the edge of the table, which keeps the CV to three pages. */
   .work__details p {
-    max-width: var(--measure);
+    max-width: none;
     font-family: var(--font-sans);
     font-size: var(--text-md);
     line-height: 1.42;

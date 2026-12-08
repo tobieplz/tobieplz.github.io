@@ -4,13 +4,13 @@ import { hidden, text } from './text'
 export const content: Content = {
   locale: 'en',
   title: 'Senior Product Engineer',
-  tagline: 'Frontend, design & AI',
+  tagline: 'Full stack, design & AI',
 
   meta: {
     index: {
       title: 'Tobias Sjösten · Senior Product Engineer',
       description:
-        'Senior product engineer with 13+ years across frontend, design and AI. Selected work, clients and experience.',
+        'Senior product engineer with 13+ years across the full stack, design and AI. Selected work, clients and experience.',
     },
     notFound: {
       title: 'Not found · Tobias Sjösten',
@@ -39,7 +39,7 @@ export const content: Content = {
   },
 
   index: {
-    lead: text`I build things for the web, and I usually design them too. 13+\u00a0years in, I have been the developer, the designer and, for a while, the head of development, for startups, agencies and some very large organisations.`,
+    lead: text`I build websites and apps, front end and back, and I usually design them too. 13+\u00a0years in, I have been the developer, the designer and, for a while, the head of development, for startups, agencies and some very large organisations.`,
 
     about: {
       heading: 'About',
@@ -47,14 +47,14 @@ export const content: Content = {
       facts: [
         { label: 'Role', value: 'Senior Product Engineer' },
         { label: 'Since', value: '2013' },
-        { label: 'Focus', value: 'Frontend, design, AI' },
+        { label: 'Focus', value: 'Full stack, design, AI' },
         { label: 'Clients', value: '20+, from startups to large organisations' },
         { label: 'Languages', value: 'Swedish, English' },
       ],
       bio: [
-        text`Hi, I’m Tobias. I started out in 2013 making iOS apps and websites, moved into design engineering, ran development for a fintech product, and have spent the last few years as a senior frontend consultant. Along the way I have worked in Vue and React, in CMSs and e-commerce platforms, and in Figma about as much as in the editor.`,
-        text`I like being early on new tools. Lately that means AI, which is now part of everything I do: working out what to build, sketching and designing it, and writing the code.`,
-        text`I’m happy in a small team where things move quickly, and just as happy on the long haul in a big project. Give me a problem and some trust and I’ll take it from idea to shipped, or lead the team that does.`,
+        text`Hi, I’m Tobias. I started out in 2013 making iOS apps and websites, moved into design engineering, ran development for a fintech product, and have spent the last few years as a senior consultant. Along the way I have worked across the whole stack, from Vue and React to apps, APIs and backends, and in Figma about as much as in the editor.`,
+        text`I like being early on new tools. Lately that means AI, which is now part of everything I do: working out what to build, sketching and designing it, writing the code and testing it.`,
+        text`The role that suits me best is tech lead. I have run development for a product and taken a platform from architecture to production on my own, and I can show a team how to put AI to work without the quality slipping.`,
         text`The work is listed below. Most client names are hidden because clients like their privacy. If I gave you a passphrase, tap any hidden name and type it in.`,
       ],
     },
@@ -84,65 +84,77 @@ export const content: Content = {
           client: 'c01',
           years: '2025–now',
           sector: 'Health & wellness',
-          role: 'Designer & full-stack developer',
-          stack: ['Expo', 'React Native', 'Headless API'],
+          role: 'Designer, full-stack & app developer',
+          stack: ['PHP 8', 'WordPress', 'WooCommerce', 'React Native'],
           story: [
-            text`A one-person project for ${hidden('c01')}, started in 2025 and still going. I do all of it: architecture, design, development, testing and deployment.`,
-            text`I am building an app for iOS and Android in Expo, and I wrote the headless API that serves every platform. I am also rebuilding their website with my own design, replacing a WordPress site with an older look.`,
+            text`A one-person project for ${hidden('c01')}, started in 2025 and still going: a membership platform for online training, with a website and an app for iOS and Android. I do all of it, from architecture and design to testing and deployment. It went live in November 2026.`,
+            text`At the core is a WordPress plugin I wrote from scratch in modern PHP 8, with close to 40 database tables, 67 versioned migrations and a REST API of more than 100 endpoints that both the website and the app are built on. It runs training programmes and courses, a form builder, a video library, live sessions with chat and push notifications. WooCommerce and Stripe handle checkout, memberships and subscriptions.`,
+            text`The app is React Native with Expo and TypeScript: video, offline downloads, Chromecast and over-the-air updates. More than 4,000 PHPUnit tests run in GitLab CI, and I moved the content and member data over from the old system with my own WP-CLI commands. AI has been the accelerator all the way (Claude Code), from requirements and architecture to code, tests and QA.`,
           ],
         },
         {
           client: 'c02',
+          years: '2025',
+          sector: 'Home & interior',
+          role: 'Frontend developer',
+          stack: ['Magento 2', 'PHP', 'JavaScript', 'Docker'],
+          story: [
+            text`Analysis and further development of the online store of ${hidden('c02')}, built on Magento 2 with a .NET service beside it that talks to the business system. I set up the development environment with Docker and Ansible and went through the store’s modules, PHP templates, JavaScript and styles.`,
+            text`Out of that came a prioritised plan for performance and stability: the product visualiser, how scripts, fonts and third-party libraries load, and bot protection for the search. Then I made the first fixes in the store’s PHTML templates.`,
+          ],
+        },
+        {
+          client: 'c03',
           years: '2026',
           sector: 'E-commerce',
           role: 'AI engineer & frontend developer',
           stack: ['Vue 3', 'TypeScript', 'Pinia', 'Shopify'],
           story: [
-            text`Designed and built the whole web platform for ${hidden('c02')}, from the first visual direction to the finished thing on desktop and mobile.`,
+            text`Designed and built the whole web platform for ${hidden('c03')}, from the first visual direction to the finished thing on desktop and mobile.`,
             text`The frontend is Vue 3 and TypeScript: responsive views, animations, several languages, and proper SEO with metadata and structured data. Behind it sits a headless Shopify setup with product listings, product pages, variants, cart and checkout, plus a booking flow that runs through an external form service.`,
           ],
         },
         {
-          client: 'c03',
+          client: 'c04',
           years: '2024–2025',
           sector: 'Food & beverage',
           role: 'AI engineer & frontend developer',
           stack: ['React', 'TypeScript', 'Next.js'],
           story: [
-            text`Frontend on the next version of the internal system at ${hidden('c03')}, the one their staff use to keep track of machines out at customers. Mostly it was about making it responsive and pleasant to use, with a fair amount of data handling and charts. I made the smaller design calls as we went.`,
+            text`Frontend on the next version of the internal system at ${hidden('c04')}, the one their staff use to keep track of machines out at customers. Mostly it was about making it responsive and pleasant to use, with a fair amount of data handling and charts. I made the smaller design calls as we went.`,
             text`This is also where I started using AI in earnest, to build and improve the charts and visualisations.`,
           ],
         },
         {
-          client: 'c04',
+          client: 'c05',
           years: '2024–2026',
           sector: 'Healthcare',
           role: 'AI engineer & frontend developer',
           stack: ['WordPress', 'React'],
           story: [
-            text`Ongoing frontend work on the websites and digital services of ${hidden('c04')}: WordPress with React components on top, tuned for speed, small screens and a good experience.`,
+            text`Ongoing frontend work on the websites and digital services of ${hidden('c05')}: WordPress with React components on top, tuned for speed, small screens and a good experience.`,
             text`Theme work, plus integrations with the WordPress REST API so the content stays dynamic and the editors’ day stays easy.`,
           ],
         },
         {
-          client: 'c05',
+          client: 'c06',
           years: '2023–2025',
           sector: 'Public sector',
           role: 'Frontend developer',
           stack: ['WordPress', 'WooCommerce', 'Python'],
           story: [
-            text`Kept the online catalogue of ${hidden('c05')} running and improving. It is an e-commerce site that schools and municipalities order from. Frontend in WordPress and WooCommerce, with theme work, REST API integrations and a lot of product data. I also went into the legacy code to make things faster.`,
+            text`Kept the online catalogue of ${hidden('c06')} running and improving. It is an e-commerce site that schools and municipalities order from. Frontend in WordPress and WooCommerce, with theme work, REST API integrations and a lot of product data. I also went into the legacy code to make things faster.`,
             text`On the side I extended the Python scripts that import Excel and CSV files into WooCommerce, and wrote new ones to fetch, convert and sanity-check product data.`,
           ],
         },
         {
-          client: 'c06',
+          client: 'c07',
           years: '2023–2024',
           sector: 'Industry organisation',
           role: 'Frontend developer',
           stack: ['Optimizely'],
           story: [
-            text`Frontend developer on the build of the new ${hidden('c06', 'site')}, in Optimizely CMS, with a heavy focus on accessibility (WCAG) and on being easy to use.`,
+            text`Frontend developer on the build of the new ${hidden('c07', 'site')}, in Optimizely CMS, with a heavy focus on accessibility (WCAG) and on being easy to use.`,
           ],
         },
         {
@@ -156,13 +168,13 @@ export const content: Content = {
           ],
         },
         {
-          client: 'c08',
+          client: 'c09',
           years: '2019–2021',
           sector: 'Insurtech',
           role: 'Head of development & frontend developer',
           stack: ['Vue', 'Figma'],
           story: [
-            text`Head of development and frontend developer at ${hidden('c08', 'short')}, a digital credit insurance for small and medium-sized businesses. I drove the product forward together with product and design.`,
+            text`Head of development and frontend developer at ${hidden('c09', 'short')}, a digital credit insurance for small and medium-sized businesses. I drove the product forward together with product and design.`,
             text`I built the web app, with BankID login and signing, and an API that issues credit insurance per invoice, with the insurance PDFs signed through Scrive. I also wrote the API and developer docs in ReadMe, complete with a live demo.`,
             text`Around that: evaluating and looking after third-party integrations (currency data, regional payment methods, KYC, company data, e-signing), advising on innovation projects across the group, and working with legal and compliance on EU-ready agreements and insurance terms.`,
           ],
@@ -175,18 +187,18 @@ export const content: Content = {
       more: (count) => `${count} more clients`,
       engagements: [
         { client: { name: 'StoEr' }, sector: 'Fintech', work: 'Loan system for banks' },
-        { client: 'c10', sector: 'Retail', work: 'Website' },
-        { client: 'c11', sector: 'Gaming', work: 'Website' },
+        { client: 'c11', sector: 'Retail', work: 'Website' },
+        { client: 'c12', sector: 'Gaming', work: 'Website' },
         { client: { name: 'Deloitte' }, sector: 'Consulting', work: 'Website' },
-        { client: 'c13', sector: 'Insurance', work: 'Chatbot' },
+        { client: 'c14', sector: 'Insurance', work: 'Chatbot' },
         { client: { name: 'Mobiento' }, sector: 'Agency', work: 'Website' },
-        { client: 'c15', sector: 'Industry', work: 'iOS app' },
-        { client: 'c16', sector: 'Insurance', work: 'Online sales tool' },
-        { client: 'c17', sector: 'Construction', work: 'Digital services' },
-        { client: 'c18', sector: 'Non-profit', work: 'Website' },
-        { client: 'c19', sector: 'Retail', work: 'iOS app' },
-        { client: 'c20', sector: 'Media', work: 'Digital system' },
-        { client: 'c21', sector: 'Industry', work: 'iOS app' },
+        { client: 'c16', sector: 'Industry', work: 'iOS app' },
+        { client: 'c17', sector: 'Insurance', work: 'Online sales tool' },
+        { client: 'c18', sector: 'Construction', work: 'Digital services' },
+        { client: 'c19', sector: 'Non-profit', work: 'Website' },
+        { client: 'c20', sector: 'Retail', work: 'iOS app' },
+        { client: 'c21', sector: 'Media', work: 'Digital system' },
+        { client: 'c22', sector: 'Industry', work: 'iOS app' },
       ],
     },
 

@@ -4,13 +4,13 @@ import { hidden, text } from './text'
 export const content: Content = {
   locale: 'sv',
   title: 'Senior Product Engineer',
-  tagline: 'Frontend, design & AI',
+  tagline: 'Fullstack, design & AI',
 
   meta: {
     index: {
       title: 'Tobias Sjösten · Senior Product Engineer',
       description:
-        'Senior product engineer med över 13 års erfarenhet av frontend, design och AI. Utvalda uppdrag, kunder och erfarenhet.',
+        'Senior product engineer med över 13 års erfarenhet av fullstackutveckling, design och AI. Utvalda uppdrag, kunder och erfarenhet.',
     },
     notFound: {
       title: 'Sidan finns inte · Tobias Sjösten',
@@ -39,7 +39,7 @@ export const content: Content = {
   },
 
   index: {
-    lead: text`Jag bygger saker för webben, och oftast designar jag dem också. Efter 13+\u00a0år har jag hunnit vara utvecklaren, designern och under en period utvecklingsansvarig, åt startups, byråer och några riktigt stora organisationer.`,
+    lead: text`Jag bygger webbplatser och appar, från frontend till backend, och oftast designar jag dem också. Efter 13+\u00a0år har jag hunnit vara utvecklaren, designern och under en period utvecklingsansvarig, åt startups, byråer och några riktigt stora organisationer.`,
 
     about: {
       heading: 'Om mig',
@@ -47,14 +47,14 @@ export const content: Content = {
       facts: [
         { label: 'Roll', value: 'Senior Product Engineer' },
         { label: 'Sedan', value: '2013' },
-        { label: 'Fokus', value: 'Frontend, design, AI' },
+        { label: 'Fokus', value: 'Fullstack, design, AI' },
         { label: 'Kunder', value: 'Över 20, från startups till stora organisationer' },
         { label: 'Språk', value: 'Svenska, engelska' },
       ],
       bio: [
-        text`Hej, jag heter Tobias. Jag började 2013 med iOS-appar och webbplatser, gled över i design engineering, ledde utvecklingen av en fintechprodukt och har de senaste åren varit senior frontendkonsult. På vägen har jag jobbat i Vue och React, i CMS:er och e-handelsplattformar, och ungefär lika mycket i Figma som i editorn.`,
-        text`Jag gillar att vara tidigt ute med nya verktyg. På sistone betyder det AI, som numera är en del av allt jag gör: att lista ut vad som ska byggas, skissa och designa det, och skriva koden.`,
-        text`Jag trivs i ett litet team där det går undan, och lika bra i det långa loppet i ett stort projekt. Ge mig ett problem och lite förtroende så tar jag det från idé till lansering, eller leder teamet som gör det.`,
+        text`Hej, jag heter Tobias. Jag började 2013 med iOS-appar och webbplatser, gled över i design engineering, ledde utvecklingen av en fintechprodukt och har de senaste åren varit seniorkonsult. På vägen har jag jobbat i hela stacken, från Vue och React till appar, API:er och backend, och ungefär lika mycket i Figma som i editorn.`,
+        text`Jag gillar att vara tidigt ute med nya verktyg. På sistone betyder det AI, som numera är en del av allt jag gör: att lista ut vad som ska byggas, skissa och designa det, skriva koden och testa den.`,
+        text`Rollen som passar mig bäst är tech lead. Jag har lett utvecklingen av en produkt och tagit en plattform från arkitektur till produktion på egen hand, och jag kan visa ett team hur man får nytta av AI utan att tumma på kvaliteten.`,
         text`Uppdragen finns här nedanför. De flesta kundnamnen är dolda eftersom kunder uppskattar diskretion. Har du fått en lösenfras av mig, tryck på ett dolt namn och skriv in den.`,
       ],
     },
@@ -84,65 +84,77 @@ export const content: Content = {
           client: 'c01',
           years: '2025–nu',
           sector: 'Hälsa & friskvård',
-          role: 'Designer & fullstackutvecklare',
-          stack: ['Expo', 'React Native', 'Headless API'],
+          role: 'Designer, fullstack- & apputvecklare',
+          stack: ['PHP 8', 'WordPress', 'WooCommerce', 'React Native'],
           story: [
-            text`Ett enmansprojekt åt ${hidden('c01')} som började 2025 och fortfarande pågår. Jag gör allt: arkitektur, design, utveckling, test och driftsättning.`,
-            text`Jag bygger en app för iOS och Android i Expo, och har skrivit det headless-API som servar alla plattformar. Jag bygger också om deras webbplats med min egen design, som ersätter en WordPress-sajt med äldre formspråk.`,
+            text`Ett enmansprojekt åt ${hidden('c01')} som började 2025 och fortfarande pågår: en medlemsplattform för träning online, med webbplats och app för iOS och Android. Jag gör allt, från arkitektur och design till test och driftsättning. Den gick i produktion i november 2026.`,
+            text`Kärnan är ett WordPress-plugin som jag skrivit från grunden i modern PHP 8, med närmare 40 databastabeller, 67 versionsstyrda migreringar och ett REST API med över 100 endpoints som både webbplatsen och appen bygger på. Det driver träningsprogram och kurser, en formulärbyggare, ett videoarkiv, livesändningar med chatt och pushnotiser. WooCommerce och Stripe sköter kassa, medlemskap och prenumerationer.`,
+            text`Appen är React Native med Expo och TypeScript: video, offlinenedladdning, Chromecast och over-the-air-uppdateringar. Drygt 4\u00a0000 PHPUnit-tester körs i GitLab CI, och jag flyttade innehåll och medlemsdata från den gamla lösningen med egna WP-CLI-kommandon. AI har varit acceleratorn hela vägen (Claude Code), från krav och arkitektur till kod, tester och QA.`,
           ],
         },
         {
           client: 'c02',
+          years: '2025',
+          sector: 'Heminredning',
+          role: 'Frontendutvecklare',
+          stack: ['Magento 2', 'PHP', 'JavaScript', 'Docker'],
+          story: [
+            text`Analys och vidareutveckling av e-handeln hos ${hidden('c02')}, byggd på Magento 2 med en .NET-tjänst vid sidan av som pratar med affärssystemet. Jag satte upp utvecklingsmiljön med Docker och Ansible och gick igenom butikens moduler, PHP-mallar, JavaScript och stilmallar.`,
+            text`Ur det kom en prioriterad åtgärdsplan för prestanda och stabilitet: produktvisualiseringen, hur skript, typsnitt och tredjepartsbibliotek laddas, och botskydd för sökfunktionen. Sedan gjorde jag de första åtgärderna i butikens PHTML-mallar.`,
+          ],
+        },
+        {
+          client: 'c03',
           years: '2026',
           sector: 'E-handel',
           role: 'AI-engineer & frontendutvecklare',
           stack: ['Vue 3', 'TypeScript', 'Pinia', 'Shopify'],
           story: [
-            text`Designade och byggde hela webbplattformen åt ${hidden('c02')}, från den första visuella riktningen till färdig lösning för desktop och mobil.`,
+            text`Designade och byggde hela webbplattformen åt ${hidden('c03')}, från den första visuella riktningen till färdig lösning för desktop och mobil.`,
             text`Frontenden är Vue 3 och TypeScript: responsiva vyer, animationer, flera språk och ordentlig SEO med metadata och strukturerad data. Bakom den ligger en headless Shopify-lösning med produktlistor, produktsidor, variantval, kundvagn och kassa, plus ett bokningsflöde via en extern formulärtjänst.`,
           ],
         },
         {
-          client: 'c03',
+          client: 'c04',
           years: '2024–2025',
           sector: 'Mat & dryck',
           role: 'AI-engineer & frontendutvecklare',
           stack: ['React', 'TypeScript', 'Next.js'],
           story: [
-            text`Frontend i nästa version av det interna systemet hos ${hidden('c03')}, det som personalen använder för att hålla koll på maskinerna ute hos kund. Mest handlade det om att göra det responsivt och trevligt att använda, med en hel del datahantering och grafer. De mindre designbesluten tog jag längs vägen.`,
+            text`Frontend i nästa version av det interna systemet hos ${hidden('c04')}, det som personalen använder för att hålla koll på maskinerna ute hos kund. Mest handlade det om att göra det responsivt och trevligt att använda, med en hel del datahantering och grafer. De mindre designbesluten tog jag längs vägen.`,
             text`Det var också här jag på allvar började använda AI, för att bygga och förbättra grafer och visualiseringar.`,
           ],
         },
         {
-          client: 'c04',
+          client: 'c05',
           years: '2024–2026',
           sector: 'Vård',
           role: 'AI-engineer & frontendutvecklare',
           stack: ['WordPress', 'React'],
           story: [
-            text`Löpande frontendarbete på webbplatserna och de digitala tjänsterna hos ${hidden('c04')}: WordPress med React-komponenter ovanpå, trimmat för snabbhet, små skärmar och en bra upplevelse.`,
+            text`Löpande frontendarbete på webbplatserna och de digitala tjänsterna hos ${hidden('c05')}: WordPress med React-komponenter ovanpå, trimmat för snabbhet, små skärmar och en bra upplevelse.`,
             text`Temaanpassningar, plus integrationer mot WordPress REST API så att innehållet hålls dynamiskt och redaktörernas vardag enkel.`,
           ],
         },
         {
-          client: 'c05',
+          client: 'c06',
           years: '2023–2025',
           sector: 'Offentlig sektor',
           role: 'Frontendutvecklare',
           stack: ['WordPress', 'WooCommerce', 'Python'],
           story: [
-            text`Förvaltade och vidareutvecklade webbkatalogen hos ${hidden('c05')}, en e-handel som skolor och kommuner beställer från. Frontend i WordPress och WooCommerce, med temaanpassningar, REST API-integrationer och mycket produktdata. Jag gick också in i den äldre koden för att få upp farten.`,
+            text`Förvaltade och vidareutvecklade webbkatalogen hos ${hidden('c06')}, en e-handel som skolor och kommuner beställer från. Frontend i WordPress och WooCommerce, med temaanpassningar, REST API-integrationer och mycket produktdata. Jag gick också in i den äldre koden för att få upp farten.`,
             text`Vid sidan av byggde jag vidare på Python-skripten som importerar Excel- och CSV-filer till WooCommerce, och skrev nya för att hämta, konvertera och kvalitetssäkra produktdata.`,
           ],
         },
         {
-          client: 'c06',
+          client: 'c07',
           years: '2023–2024',
           sector: 'Branschorganisation',
           role: 'Frontendutvecklare',
           stack: ['Optimizely'],
           story: [
-            text`Frontendutvecklare i bygget av nya ${hidden('c06', 'site')}, i Optimizely CMS, med stort fokus på tillgänglighet (WCAG) och användarvänlighet.`,
+            text`Frontendutvecklare i bygget av nya ${hidden('c07', 'site')}, i Optimizely CMS, med stort fokus på tillgänglighet (WCAG) och användarvänlighet.`,
           ],
         },
         {
@@ -156,13 +168,13 @@ export const content: Content = {
           ],
         },
         {
-          client: 'c08',
+          client: 'c09',
           years: '2019–2021',
           sector: 'Insurtech',
           role: 'Utvecklingsansvarig & frontendutvecklare',
           stack: ['Vue', 'Figma'],
           story: [
-            text`Utvecklingsansvarig och frontendutvecklare på ${hidden('c08', 'short')}, en digital kreditförsäkring för små och medelstora företag. Jag drev produkten framåt tillsammans med produkt och design.`,
+            text`Utvecklingsansvarig och frontendutvecklare på ${hidden('c09', 'short')}, en digital kreditförsäkring för små och medelstora företag. Jag drev produkten framåt tillsammans med produkt och design.`,
             text`Jag byggde webbappen, med inloggning och signering via BankID, och ett API som levererar kreditförsäkring per faktura, där försäkrings-PDF:erna signeras via Scrive. Jag skrev också API- och utvecklardokumentationen i ReadMe, med en livedemo.`,
             text`Runt det: utvärdering och förvaltning av tredjepartsintegrationer (valutadata, regionala betalmetoder, KYC, bolagsdata, e-signering), rådgivning i innovationsprojekt i koncernen, och samarbete med juridik och compliance kring EU-anpassade avtal och försäkringsvillkor.`,
           ],
@@ -175,18 +187,18 @@ export const content: Content = {
       more: (count) => `${count} kunder till`,
       engagements: [
         { client: { name: 'StoEr' }, sector: 'Fintech', work: 'Lånesystem för banker' },
-        { client: 'c10', sector: 'Handel', work: 'Webbplats' },
-        { client: 'c11', sector: 'Spel', work: 'Webbplats' },
+        { client: 'c11', sector: 'Handel', work: 'Webbplats' },
+        { client: 'c12', sector: 'Spel', work: 'Webbplats' },
         { client: { name: 'Deloitte' }, sector: 'Konsult', work: 'Webbplats' },
-        { client: 'c13', sector: 'Försäkring', work: 'Chattbot' },
+        { client: 'c14', sector: 'Försäkring', work: 'Chattbot' },
         { client: { name: 'Mobiento' }, sector: 'Byrå', work: 'Webbplats' },
-        { client: 'c15', sector: 'Industri', work: 'iOS-app' },
-        { client: 'c16', sector: 'Försäkring', work: 'Säljverktyg online' },
-        { client: 'c17', sector: 'Bygg', work: 'Digitala tjänster' },
-        { client: 'c18', sector: 'Ideell sektor', work: 'Webbplats' },
-        { client: 'c19', sector: 'Handel', work: 'iOS-app' },
-        { client: 'c20', sector: 'Media', work: 'Digitalt system' },
-        { client: 'c21', sector: 'Industri', work: 'iOS-app' },
+        { client: 'c16', sector: 'Industri', work: 'iOS-app' },
+        { client: 'c17', sector: 'Försäkring', work: 'Säljverktyg online' },
+        { client: 'c18', sector: 'Bygg', work: 'Digitala tjänster' },
+        { client: 'c19', sector: 'Ideell sektor', work: 'Webbplats' },
+        { client: 'c20', sector: 'Handel', work: 'iOS-app' },
+        { client: 'c21', sector: 'Media', work: 'Digitalt system' },
+        { client: 'c22', sector: 'Industri', work: 'iOS-app' },
       ],
     },
 

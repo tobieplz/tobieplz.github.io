@@ -318,7 +318,7 @@ const addressLength = Math.max(...channels.map(({ text }) => text.length))
   }
 
   .intro__lead {
-    max-width: 58ch;
+    max-width: 64ch;
   }
 
   /* On paper: a small photo, the facts in one column beside it, and then the text. */
