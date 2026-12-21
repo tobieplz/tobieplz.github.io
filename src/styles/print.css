@@ -3,9 +3,10 @@
  * each component hides its own controls in its own print block.
  */
 @media print {
+  /* Less margin above and below than at the sides: that is what keeps ten projects on three pages. */
   @page {
     size: A4;
-    margin: 12mm;
+    margin: 10mm 12mm;
   }
 
   :root,
@@ -29,8 +30,9 @@
     --index-gap: 0.75rem;
   }
 
+  /* A pixel tighter than on screen. Over some forty rows that is most of a section. */
   .index__row {
-    padding-block: var(--space-1);
+    padding-block: 0.1875rem;
     break-inside: avoid;
   }
 
@@ -44,6 +46,6 @@
   }
 
   .prose > p + p {
-    margin-top: var(--space-2);
+    margin-top: 0.375rem;
   }
 }

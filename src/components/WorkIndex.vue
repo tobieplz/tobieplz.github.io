@@ -232,7 +232,7 @@ function clientLabel({ client }: Project): string {
   }
 
   .work__details > :last-child {
-    padding-bottom: var(--space-2);
+    padding-bottom: 0.375rem;
   }
 
   /* On paper a write-up runs to the edge of the table, which keeps the CV to three pages. */
@@ -241,8 +241,9 @@ function clientLabel({ client }: Project): string {
     font-family: var(--font-sans);
     font-size: var(--text-md);
     line-height: 1.42;
-    orphans: 2;
-    widows: 2;
+
+    /* Whole paragraphs only: asked for two lines, the browser still left one alone on a page. */
+    break-inside: avoid;
   }
 }
 </style>

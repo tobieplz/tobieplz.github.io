@@ -18,17 +18,18 @@ export const SLOTS = [
   'c05',
   'c06',
   'c07',
-  'c09',
-  'c11',
+  'c08',
+  'c10',
   'c12',
-  'c14',
-  'c16',
+  'c13',
+  'c15',
   'c17',
   'c18',
   'c19',
   'c20',
   'c21',
   'c22',
+  'c23',
 ] as const
 
 export type Slot = (typeof SLOTS)[number]
