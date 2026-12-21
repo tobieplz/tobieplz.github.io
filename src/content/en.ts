@@ -99,7 +99,7 @@ export const content: Content = {
           role: 'Designer & full-stack developer',
           stack: ['SvelteKit', 'TypeScript', 'Cloudflare Workers', 'D1'],
           story: [
-            text`A web app for ${hidden('c02')}, a solo practitioner whose client work ran on emailed PDFs, Google Forms and photo attachments. Now there is a public site with self-service booking, a mobile-first app for the clients’ daily exercises, and an admin for building programmes and comparing photos side by side. Built and launched in three weeks, and it costs about five dollars a month to run.`,
+            text`A web app for ${hidden('c02')}, a solo practitioner whose client work ran on emailed PDFs, Google Forms and photo attachments. Now there is a public site with self-service booking, a mobile-first app for the clients’ daily exercises, and an admin for building programmes and comparing photos side by side. It costs about five dollars a month to run.`,
             text`It is SvelteKit, server-rendered on Cloudflare Workers, with the database and files pinned to the EU because this is health data: explicit consent, deletion on request and no third-party tracking. Clients log in with one-time codes, the practitioner with a passkey, and photos are stripped of metadata in the browser before upload. 325 unit tests and 90 end-to-end tests run on every push, and the interface is built to WCAG 2.2 AA.`,
           ],
         },

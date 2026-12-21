@@ -99,7 +99,7 @@ export const content: Content = {
           role: 'Designer & fullstackutvecklare',
           stack: ['SvelteKit', 'TypeScript', 'Cloudflare Workers', 'D1'],
           story: [
-            text`En webbapp åt ${hidden('c02')}, en instruktör med egen verksamhet vars klientarbete gick via mejlade PDF:er, Google Forms och bifogade foton. Nu finns en publik webbplats med självbokning, en mobilanpassad app för klienternas dagliga övningar, och en admin för att bygga program och jämföra foton sida vid sida. Byggd och lanserad på tre veckor, och den kostar ungefär fem dollar i månaden att driva.`,
+            text`En webbapp åt ${hidden('c02')}, en instruktör med egen verksamhet vars klientarbete gick via mejlade PDF:er, Google Forms och bifogade foton. Nu finns en publik webbplats med självbokning, en mobilanpassad app för klienternas dagliga övningar, och en admin för att bygga program och jämföra foton sida vid sida. Den kostar ungefär fem dollar i månaden att driva.`,
             text`Det är SvelteKit, serverrenderat på Cloudflare Workers, med databas och filer låsta till EU eftersom det handlar om hälsodata: uttryckligt samtycke, radering på begäran och ingen spårning från tredje part. Klienterna loggar in med engångskoder, instruktören med en passkey, och foton rensas på metadata i webbläsaren innan de laddas upp. 325 enhetstester och 90 end-to-end-tester körs vid varje push, och gränssnittet är byggt för WCAG 2.2 AA.`,
           ],
         },
