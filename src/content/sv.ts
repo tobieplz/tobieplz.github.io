@@ -216,7 +216,11 @@ export const content: Content = {
     experience: {
       heading: 'Erfarenhet',
       jobs: [
-        { employer: 'Esatto', years: '2023–nu', title: 'Senior frontendutvecklare' },
+        {
+          employer: 'Esatto',
+          years: '2023–nu',
+          title: 'AI-engineer & senior fullstackutvecklare',
+        },
         {
           employer: 'PostNord',
           years: '2021–2023',
